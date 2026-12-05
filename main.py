@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Write the one-sentence deadline excuse entry for make.fun."""
+"""Write the one-sentence deadline excuse entry for make.fun.
+
+The excuse in one breath: delegation, confident false success, and a
+summary that convicts someone else.
+"""
 
 import os
 import sys
 
 ENTRY = (
-    "Sorry, I delegated the deadline to twelve subagents, each confidently "
-    "reported success, and their unanimous summary proved someone else had "
-    "missed it yesterday."
+    "Sorry, I split the deadline among twelve subagents, every one "
+    "reported success, and their unanimous summary proved someone else "
+    "had missed it yesterday."
 )
 
 
